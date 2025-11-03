@@ -1,0 +1,125 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.changelog {
+  background: #fff;
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  width: 90%;
+  max-width: 700px; 
+}
+
+h1 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 5px;
+}
+
+.subtitulo {
+  text-align: center;
+  color: #777;
+  margin-bottom: 30px;
+  font-size: 14px;
+}
+
+.linea-tiempo {
+  position: relative;
+  margin-left: 120px; 
+  padding-left: 20px;
+  border-left: 3px solid #1e90ff;
+}
+
+.item {
+  margin-bottom: 25px;
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+}
+
+.fecha {
+  font-size: 13px;
+  color: #555;
+  position: absolute;
+  left: -130px; 
+  width: 110px; 
+  text-align: right;
+  font-weight: 500;
+}
+
+.punto {
+  width: 12px;
+  height: 12px;
+  background-color: #1e90ff;
+  border-radius: 50%;
+  position: absolute;
+  left: -8px;
+  top: 4px;
+  border: 2px solid white; 
+  box-shadow: 0 0 0 2px #1e90ff; 
+}
+
+.evento {
+  margin-left: 15px;
+  font-size: 15px;
+  line-height: 1.4;
+  padding-bottom: 5px;
+}
+
+.boton {
+  display: block;
+  width: fit-content;
+  margin: 30px auto 0;
+  padding: 10px 25px;
+  background-color: #1e90ff;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.3s ease;
+  font-weight: 500;
+}
+
+.boton:hover {
+  background-color: #0078d7;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Smarthpones */
+@media (max-width: 768px) {
+  .changelog {
+    padding: 20px;
+    margin: 10px;
+  }
+  
+  .linea-tiempo {
+    margin-left: 0;
+    padding-left: 0;
+    border-left: none;
+  }
+  
+  .fecha {
+    position: static;
+    width: auto;
+    text-align: left;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #1e90ff;
+  }
+  
+  .punto {
+    display: none;
+  }
+  
+  .item {
+    display: block;
+    padding-left: 15px;
+    border-left: 2px solid #1e90ff;
+  }
+}
